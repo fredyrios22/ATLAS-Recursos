@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATLAS 01.05 | Propiedades de los números reales</title>
+<style>
+:root{font:16px/1.6 system-ui,sans-serif;color:#20372b;background:#f2f6f3}*{box-sizing:border-box}body{margin:0}header,footer{background:#173e2a;color:white;padding:24px max(20px,calc((100% - 1080px)/2))}header small{letter-spacing:.13em;color:#c8e6d0}h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.2;margin:12px 0}h2,h3{line-height:1.3}main{max-width:1120px;margin:auto;padding:24px 20px}article,section.panel{background:white;border:1px solid #d6e2d9;border-radius:16px;padding:24px;margin-bottom:18px}nav,.actions,.choices{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}button,select{font:inherit;border:1px solid #789383;border-radius:8px;padding:10px 15px;background:white;color:#173e2a;cursor:pointer}button[aria-current=true],button.primary{background:#205c39;color:white}button[aria-pressed=true]{background:#d2ead9;border:2px solid #205c39;padding:9px 14px}button:disabled{opacity:.5;cursor:default}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #b26c10;outline-offset:3px}.layout{display:grid;grid-template-columns:1fr 1fr;gap:24px}.muted{color:#52665a}.number{font-size:2.7rem;font-weight:750;margin:10px 0}.feedback{background:#edf4ef;border-left:4px solid #52815e;padding:14px;border-radius:6px;min-height:56px}.wrong{background:#fff4df;border-color:#a36b19}.sets{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.sets button{min-height:65px}.sets strong{display:block;font-size:1.4rem}svg{width:100%;height:auto;display:block}svg text{font-family:system-ui;fill:#20372b}.region{stroke:#82978a;stroke-width:1.5;fill:#f3f6f4}.region.on{stroke:#24633d;stroke-width:3;fill:#c3e0cb}.region.irr.on{fill:#f6dfae;stroke:#966318}table{border-collapse:collapse;width:100%}th,td{padding:9px;text-align:left;border-bottom:1px solid #d6e2d9}th{background:#e9f1eb}details{padding:12px 0;border-bottom:1px solid #d6e2d9}summary{cursor:pointer;font-weight:650}.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:white;padding:10px;z-index:3}progress{width:100%;accent-color:#205c39}footer p{margin:5px 0} [hidden]{display:none!important}@media(max-width:700px){.layout{grid-template-columns:1fr}article,section.panel{padding:16px}.sets{grid-template-columns:repeat(2,1fr)}}
+
+input{font:inherit;max-width:100%;padding:9px;border:1px solid #789383;border-radius:8px}input[type=range]{width:100%;accent-color:#205c39}input:focus-visible{outline:3px solid #b26c10}output{font-weight:bold}.blue{color:#215db5}.orange{color:#a85a08}.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.metrics div{background:#edf4ef;padding:12px;border-radius:8px}.metrics strong{display:block;font-size:1.6rem}.graph{border:1px solid #d6e2d9;border-radius:12px;padding:8px}.formula{font-size:1.6rem;font-weight:bold}.question{margin:18px 0}.question input{width:110px} .question .feedback{margin-top:8px} 
+.rep{text-decoration:overline}.metrics{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}textarea{width:100%;font:inherit;border:1px solid #789383;border-radius:8px}select{max-width:100%}.frac{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;line-height:1.2}.frac span:first-child{border-bottom:1px solid;padding:0 5px}label{display:block;margin-top:10px}.question select{margin-right:8px}
+.diagram{margin-top:14px}.formula{overflow-wrap:anywhere}.question{border-top:1px solid #d6e2d9;padding-top:12px}.question label{font-weight:600;margin-bottom:8px}.question select{margin-bottom:8px;max-width:100%}.choice-row{display:flex;flex-wrap:wrap;gap:8px}.choice-row button{min-width:100px}.legend{display:flex;flex-wrap:wrap;gap:18px;font-size:.95rem}.legend b{display:inline-block;width:13px;height:13px;margin-right:4px;border-radius:2px}.graph svg{max-height:350px}.area-note{margin-top:8px}.question .feedback[hidden]{display:none}.compact{margin:6px 0}.question textarea{padding:8px}fieldset{border:1px solid #d6e2d9;border-radius:12px;padding:12px;min-width:0;margin:14px 0}legend{font-weight:650}textarea:focus-visible,input:focus-visible{outline:3px solid #b26c10;outline-offset:2px}.layout>*{min-width:0}.table-wrap{overflow-x:auto}.graph{overflow:hidden}.line-scroll{overflow-x:auto}.small-screen-tip{display:none}@media(max-width:650px){.line-scroll svg{min-width:530px}.small-screen-tip{display:block}}.question select{width:min(100%,440px)}.metrics strong{overflow-wrap:anywhere}.graph svg text{font-weight:600}@media(max-width:480px){main{padding:16px 10px}header,footer{padding:20px 14px}nav button{flex:1 1 42%}.formula{font-size:1.25rem}.graph{padding:2px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metrics strong{font-size:1.25rem}}
+</style></head><body>
+<a class="skip" href="#main">Ir al contenido</a>
+<header><small>ATLAS · ÁLGEBRA Y TRIGONOMETRÍA · 01.05</small><h1>Explorando las propiedades de los números reales</h1><p>Comprende las propiedades algebraicas y de orden mediante representaciones geométricas dinámicas.</p></header>
+<main id="main">
+<article><strong>Objetivo de aprendizaje</strong><p>Interpretar y aplicar la propiedad distributiva y las propiedades de orden de los números reales mediante la coordinación de representaciones algebraicas, numéricas y geométricas.</p><p>Duración estimada: 20 minutos.</p><details><summary>Conocimientos previos</summary>Números reales, operaciones básicas, expresiones algebraicas, área de rectángulos, recta numérica y desigualdades.</details></article>
+<nav aria-label="Espacios de aprendizaje"><button data-page="0" aria-current="true">01 · Comprende</button><button data-page="1">02 · Explora</button><button data-page="2">03 · Practica</button><button data-page="3">04 · Aplica</button></nav>
+<section class="panel" id="p0"><h2>Comprende</h2>
+<p>Las propiedades de los números reales permiten transformar expresiones y desigualdades sin alterar su significado, siempre que se cumplan las condiciones de cada propiedad.</p>
+<h3>Propiedades algebraicas</h3><div class="table-wrap"><table><thead><tr><th scope="col">Propiedad</th><th scope="col">Suma</th><th scope="col">Producto</th></tr></thead><tbody>
+<tr><th scope="row">Conmutativa</th><td>a+b=b+a</td><td>ab=ba</td></tr>
+<tr><th scope="row">Asociativa</th><td>(a+b)+c=a+(b+c)</td><td>(ab)c=a(bc)</td></tr>
+<tr><th scope="row">Elemento neutro</th><td>a+0=a</td><td>a·1=a</td></tr>
+<tr><th scope="row">Inverso</th><td>a+(−a)=0</td><td>a·(1/a)=1, si a≠0</td></tr>
+</tbody></table></div>
+<h3>Propiedad distributiva</h3><p class="formula">a(b+c)=ab+ac</p><p>Multiplicar una suma por un número equivale a multiplicar cada sumando por ese número y sumar los productos. La igualdad también puede leerse de derecha a izquierda para factorizar.</p><p>Ejemplo: 3(4+2)=12+6=18. Contraejemplo: 3(4+2)≠3·4+2.</p>
+<h3>Propiedades de orden</h3><p>Si a &lt; b, para todo número real c se cumple a+c &lt; b+c. Al multiplicar ambos miembros por k:</p><ul><li>Si k&gt;0, entonces ak &lt; bk.</li><li>Si k&lt;0, entonces ak &gt; bk.</li><li>Si k=0, ambos productos son iguales a cero; se pierde la desigualdad estricta.</li></ul><p>Al dividir por un número positivo se conserva el sentido; al dividir por un número negativo se invierte. No se puede dividir por cero.</p><p>Ejemplo: 2&lt;5 implica −6&gt;−15 al multiplicar por −3. Conservar el signo &lt; produciría una afirmación falsa.</p>
+<button class="primary" data-page="1">Ir a Explora</button></section>
+<section class="panel" id="p1" hidden><h2>Explora</h2><div class="actions"><button id="areaMode" aria-pressed="true">Propiedad distributiva</button><button id="orderMode" aria-pressed="false">Propiedades de orden</button></div>
+<div id="areaPanel"><h3>Actividad 1. Un rectángulo, dos maneras de calcular su área</h3><p>Modifica las dimensiones y compara el área del rectángulo completo con la suma de las áreas parciales.</p>
+<div class="layout"><div><label for="ha">Altura a: <output id="hav" for="ha">3</output></label><input type="range" id="ha" min="1" max="8" value="3"><label for="bb">Primera base b: <output id="bbv" for="bb">4</output></label><input type="range" id="bb" min="1" max="8" value="4"><label for="bc">Segunda base c: <output id="bcv" for="bc">2</output></label><input type="range" id="bc" min="1" max="8" value="2"><button id="areaReset">Reiniciar</button></div>
+<div class="graph"><svg id="rect" viewBox="0 0 360 240" role="img" aria-label="Rectángulo dividido en dos áreas"></svg><div class="legend"><span><b style="background:#a6c9ee"></b>Área ab</span><span><b style="background:#f4d28f"></b>Área ac</span></div></div></div>
+<div class="metrics diagram"><div>Área azul · ab<strong id="ab"></strong></div><div>Área ámbar · ac<strong id="ac"></strong></div><div>Área total<strong id="total"></strong></div></div>
+<div class="feedback diagram" aria-live="polite"><p class="compact"><strong>Desarrollo:</strong> <span id="expand"></span></p><p class="compact"><strong>Factorización:</strong> <span id="factor"></span></p></div><p class="muted area-note">El modelo geométrico usa longitudes positivas. La identidad algebraica es válida para todos los números reales, incluidos cero y los negativos.</p></div>
+<div id="orderPanel" hidden><h3>Actividad 2. ¿Se conserva o se invierte el orden?</h3><p>Selecciona dos números a&lt;b y un multiplicador k. Predice el resultado antes de revelar los productos.</p>
+<div class="layout"><div><label for="oa">Número a: <output id="oav" for="oa">2</output></label><input type="range" id="oa" min="-5" max="4" value="2"><label for="ob">Número b: <output id="obv" for="ob">5</output></label><input type="range" id="ob" min="-4" max="5" value="5"><label for="ok">Multiplicador k: <output id="okv" for="ok">−1</output></label><input type="range" id="ok" min="-4" max="4" value="-1"><p class="muted">Los extremos se ajustan cuando es necesario para mantener a&lt;b.</p><button id="orderReset">Reiniciar</button></div>
+<div><p class="formula" id="original"></p><fieldset><legend>Mi predicción</legend><div class="choice-row" id="predictions"><button data-relation="lt" aria-pressed="false">ak &lt; bk</button><button data-relation="gt" aria-pressed="false">ak &gt; bk</button><button data-relation="eq" aria-pressed="false">ak = bk</button></div><div class="actions"><button id="reveal" class="primary" disabled>Comprobar y revelar</button></div></fieldset><p id="orderFeedback" class="feedback" role="status">Elige una relación para continuar.</p></div></div>
+<p class="small-screen-tip muted">Desplaza la gráfica horizontalmente si es necesario.</p><div class="graph diagram line-scroll" tabindex="0" role="region" aria-label="Gráfica de orden, desplazable horizontalmente"><svg id="numberLines" viewBox="0 0 600 232" role="img" aria-label="Rectas numéricas"></svg></div><div class="legend"><span><b style="background:#215db5"></b>a y ak</span><span><b style="background:#a85a08"></b>b y bk</span></div>
+<div id="products" class="metrics diagram" hidden><div>Producto ak<strong id="ak"></strong></div><div>Producto bk<strong id="bk"></strong></div><div>Relación<strong id="result"></strong></div></div><p class="muted">Las dos rectas tienen la misma escala. Las líneas discontinuas conectan cada número con su producto.</p></div>
+</section>
+<section class="panel" id="p2" hidden><h2>Practica</h2><progress id="progress" max="10" value="0"></progress><p id="score" role="status">0 de 10 ejercicios resueltos correctamente.</p><div id="practice"></div><button id="practiceReset">Reiniciar práctica</button></section>
+<section class="panel" id="p3" hidden><h2>Aplica</h2><p>Situaciones hipotéticas de ingeniería.</p><div id="applications"></div><h3>Preguntas de exploración</h3><p>Explica tus ideas con expresiones, representaciones o ejemplos.</p><div id="reflection"></div><p class="muted">Las respuestas permanecen en esta página durante la sesión; no se envían a ningún servidor.</p></section>
+</main><footer>ATLAS · Sistemas numéricos · Recurso 01.05</footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),num=n=>String(n).replace("-","−"),signed=n=>n<0?"("+num(n)+")":num(n);
+document.querySelectorAll("[data-page]").forEach(el=>el.onclick=()=>{const n=+el.dataset.page;for(let i=0;i<4;i++)$("p"+i).hidden=i!==n;document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-current",String(+b.dataset.page===n)));});
+function mode(area){$("areaPanel").hidden=!area;$("orderPanel").hidden=area;$("areaMode").setAttribute("aria-pressed",String(area));$("orderMode").setAttribute("aria-pressed",String(!area));}
+$("areaMode").onclick=()=>mode(true);$("orderMode").onclick=()=>mode(false);
+function drawArea(){
+ const a=+$("ha").value,b=+$("bb").value,c=+$("bc").value,w=b+c,s=Math.min(270/w,145/a),h=a*s,x=(360-w*s)/2,y=(195-h)/2+8;
+ for(const id of ["ha","bb","bc"])$(id+"v").value=$(id).value;
+ $("ab").textContent=a*b+" u²";$("ac").textContent=a*c+" u²";$("total").textContent=a*w+" u²";
+ $("expand").textContent=a+"("+b+" + "+c+") = "+a+"·"+b+" + "+a+"·"+c+" = "+a*b+" + "+a*c+" = "+a*w;
+ $("factor").textContent=a*b+" + "+a*c+" = "+a+"("+b+" + "+c+") = "+a*w;
+ const line=(x1,y1,x2,y2)=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="#52665a" stroke-width="1.2"/>';
+ const label=(px,py,t,extra="")=>'<text x="'+px+'" y="'+py+'" text-anchor="middle" font-size="12" '+extra+'>'+t+'</text>';
+ let svg='<rect x="'+x+'" y="'+y+'" width="'+b*s+'" height="'+h+'" fill="#a6c9ee" stroke="#215db5" stroke-width="1.5"/><rect x="'+(x+b*s)+'" y="'+y+'" width="'+c*s+'" height="'+h+'" fill="#f4d28f" stroke="#a85a08" stroke-width="1.5"/>';
+ // Area labels move outside narrow/short regions rather than overlap.
+ if(b*s>=40&&h>=23)svg+=label(x+b*s/2,y+h/2+4,"ab"); 
+ if(c*s>=40&&h>=23)svg+=label(x+(b+c/2)*s,y+h/2+4,"ac");
+ const smallB=b*s<40,smallC=c*s<40;
+ svg+=line(x-14,y,x-14,y+h)+line(x-18,y,x-10,y)+line(x-18,y+h,x-10,y+h)+label(x-24,y+h/2+4,"a="+a,'transform="rotate(-90 '+(x-24)+' '+(y+h/2+4)+')"');
+ svg+=line(x,y-10,x+b*s,y-10)+line(x+b*s,y-10,x+w*s,y-10)+[x,x+b*s,x+w*s].map(px=>line(px,y-14,px,y-6)).join("");
+ svg+=label(x+b*s/2,y-(smallB?28:16),"b="+b)+label(x+(b+c/2)*s,y-(smallC?28:16),"c="+c);
+ svg+=line(x,y+h+13,x+w*s,y+h+13)+line(x,y+h+9,x,y+h+17)+line(x+w*s,y+h+9,x+w*s,y+h+17)+label(180,y+h+31,"b+c = "+w);
+ $("rect").innerHTML=svg;$("rect").setAttribute("aria-label","Rectángulo de altura "+a+", bases "+b+" y "+c+", áreas parciales "+a*b+" y "+a*c+", área total "+a*w+".");
+}
+["ha","bb","bc"].forEach(id=>$(id).oninput=drawArea);
+$("areaReset").onclick=()=>{$("ha").value=3;$("bb").value=4;$("bc").value=2;drawArea();};
+let prediction=null,revealed=false;
+const orderValues=()=>[+$("oa").value,+$("ob").value,+$("ok").value];
+const relation=(a,b,k)=>a*k<b*k?"lt":a*k>b*k?"gt":"eq";
+const sign={lt:"<",gt:">",eq:"="};
+function drawOrder(){
+ const [a,b,k]=orderValues(),A=a*k,B=b*k,r=relation(a,b,k),x=v=>300+v*12.5,y1=65,y2=162;
+ ["oa","ob","ok"].forEach(id=>$(id+"v").value=num(+$(id).value));
+ $("original").textContent=num(a)+" < "+num(b)+"; k = "+num(k);
+ $("products").hidden=!revealed;$("reveal").disabled=prediction===null||revealed;
+ const axis=(y,label)=>{let m='<text x="16" y="'+(y-39)+'" font-size="14">'+label+'</text><line x1="40" y1="'+y+'" x2="560" y2="'+y+'" stroke="#52665a" stroke-width="1.4"/><path d="M40 '+y+' l8 -4 M40 '+y+' l8 4 M560 '+y+' l-8 -4 M560 '+y+' l-8 4" stroke="#52665a" fill="none"/>';for(let t=-20;t<=20;t++)m+='<line x1="'+x(t)+'" y1="'+(y-(t%5===0?6:3))+'" x2="'+x(t)+'" y2="'+(y+(t%5===0?6:3))+'" stroke="#82978a"/>'+(t%5===0?'<text x="'+x(t)+'" y="'+(y+22)+'" text-anchor="middle" font-size="11">'+num(t)+'</text>':""); return m;};
+ const dot=(v,y,color,label,below)=>'<circle cx="'+x(v)+'" cy="'+y+'" r="5" fill="'+color+'" stroke="white" stroke-width="1"/><path d="M'+x(v)+' '+(y+(below?6:-6))+' V'+(y+(below?32:-19))+'" stroke="'+color+'" fill="none"/><text x="'+Math.max(48,Math.min(552,x(v)))+'" y="'+(y+(below?45:-24))+'" text-anchor="middle" font-size="14" style="fill:'+color+'">'+label+'</text>';
+ let svg=axis(y1,"Números originales")+axis(y2,"Después de multiplicar por k");
+ if(revealed){svg+='<line x1="'+x(a)+'" y1="'+y1+'" x2="'+x(A)+'" y2="'+y2+'" stroke="#215db5" opacity=".7" stroke-dasharray="5 4"/><line x1="'+x(b)+'" y1="'+y1+'" x2="'+x(B)+'" y2="'+y2+'" stroke="#a85a08" opacity=".7" stroke-dasharray="5 4"/>';}
+ svg+=dot(a,y1,"#215db5","a="+num(a),false)+dot(b,y1,"#a85a08","b="+num(b),true);
+ if(revealed){
+  if(A===B)svg+='<circle cx="'+x(0)+'" cy="'+y2+'" r="8" fill="#215db5"/><circle cx="'+x(0)+'" cy="'+y2+'" r="4" fill="#a85a08"/><text x="'+x(0)+'" y="'+(y2+47)+'" text-anchor="middle" font-size="14">ak=bk=0</text>';
+  else svg+=dot(A,y2,"#215db5","ak="+num(A),false)+dot(B,y2,"#a85a08","bk="+num(B),true);
+  $("ak").textContent=num(a)+"·"+signed(k)+" = "+num(A);$("bk").textContent=num(b)+"·"+signed(k)+" = "+num(B);$("result").textContent=num(A)+" "+sign[r]+" "+num(B);
+ }else svg+='<text x="300" y="204" text-anchor="middle" font-size="13">Predice para revelar los productos</text>';
+ $("numberLines").innerHTML=svg;$("numberLines").setAttribute("aria-label","Números originales: "+num(a)+" menor que "+num(b)+(revealed?". Productos: "+$("result").textContent:". Productos ocultos hasta comprobar."));
+}
+function resetPrediction(){prediction=null;revealed=false;document.querySelectorAll("[data-relation]").forEach(b=>b.setAttribute("aria-pressed","false"));$("orderFeedback").classList.remove("wrong");$("orderFeedback").textContent="Elige una relación para continuar.";drawOrder();}
+$("oa").oninput=()=>{if(+$("oa").value>=+$("ob").value)$("ob").value=+$("oa").value+1;resetPrediction();};
+$("ob").oninput=()=>{if(+$("ob").value<=+$("oa").value)$("oa").value=+$("ob").value-1;resetPrediction();};$("ok").oninput=resetPrediction;
+document.querySelectorAll("[data-relation]").forEach(b=>b.onclick=()=>{prediction=b.dataset.relation;revealed=false;document.querySelectorAll("[data-relation]").forEach(el=>el.setAttribute("aria-pressed",String(el===b)));$("orderFeedback").classList.remove("wrong");$("orderFeedback").textContent="Predicción seleccionada. Comprueba tu respuesta.";drawOrder();});
+$("reveal").onclick=()=>{if(prediction===null)return;const [a,b,k]=orderValues(),correct=prediction===relation(a,b,k);revealed=true;drawOrder();$("orderFeedback").classList.toggle("wrong",!correct);$("orderFeedback").textContent=(correct?"Correcto. ":"Revisa tu predicción. ")+(k>0?"El factor positivo conserva el orden.":k<0?"El factor negativo refleja respecto a cero y escala por |k|; el orden se invierte.":"Ambos productos son cero. Se pierde la desigualdad estricta y la transformación no es equivalente.");};
+$("orderReset").onclick=()=>{$("oa").value=2;$("ob").value=5;$("ok").value=-1;resetPrediction();};
+const practice=[
+ ["¿Qué identidad expresa la propiedad distributiva?",["a(b+c)=ab+c","a(b+c)=ab+ac","a(b+c)=abc"],1,"Se multiplica cada sumando por a."],
+ ["Desarrolla 5(x+3).",["5x+15","5x+3","8x"],0,"5 se multiplica por x y por 3."],
+ ["Factoriza 8x+12 usando el factor común 4.",["4(8x+12)","4(2x+12)","4(2x+3)"],2,"4·2x=8x y 4·3=12."],
+ ["Calcula −2(4+3).",["−14","−5","14"],0,"−2·4+ (−2)·3=−8−6=−14."],
+ ["¿Cuál igualdad muestra la propiedad conmutativa de la suma?",["a+0=a","a+b=b+a","(a+b)+c=a+(b+c)"],1,"Se intercambia el orden de los sumandos."],
+ ["Si a<b y se suma −4 a ambos miembros, entonces:",["a−4>b−4","a−4=b−4","a−4<b−4"],2,"Sumar un número conserva el orden."],
+ ["Si −3<2, al multiplicar por 4 se obtiene:",["−12>8","−12<8","12<8"],1,"El multiplicador positivo conserva el orden."],
+ ["Si 2<5, al multiplicar por −3 se obtiene:",["−6>−15","−6<−15","6>15"],0,"El multiplicador negativo invierte el orden."],
+ ["Si 2<5, al multiplicar por cero se obtiene:",["0<0","0>0","0=0"],2,"Ambos productos coinciden; no es una transformación equivalente."],
+ ["Si −12<6, al dividir por −3 se obtiene:",["4<−2","4>−2","−4>2"],1,"Dividir por un número negativo invierte el orden."]
+];
+const apps=[
+ ["Una placa rectangular tiene altura 4 cm y bases parciales 5 cm y 3 cm. ¿Cuál es su área total?",["23 cm²","32 cm²","60 cm²"],1,"4(5+3)=20+12=32 cm²."],
+ ["Dos tramos de cable de longitudes x y 3 m se repiten cuatro veces. ¿Qué expresión da la longitud total?",["4x+12","4x+3","7x"],0,"4(x+3)=4x+12."],
+ ["Dos señales ideales cumplen v₁=−2 V y v₂=3 V. Un bloque matemático de ganancia −2 las transforma. ¿Qué relación cumplen las salidas?",["−4<6","4<−6","4>−6"],2,"El factor negativo invierte el orden: 4>−6."],
+ ["Dos lecturas ideales satisfacen 1,2<1,5. Se convierte la escala multiplicando por 1000. ¿Cuál es la relación?",["1200<1500","1200>1500","1200=1500"],0,"El factor positivo conserva el orden."],
+ ["Un modelo de medición multiplica dos lecturas distintas por una ganancia cero. ¿Qué ocurre con la información de orden?",["Se conserva","Ambas salidas son cero","Se invierte"],1,"El factor cero elimina la diferencia entre las lecturas."]
+];
+const solved=new Set();
+function questions(id,items,track){items.forEach(([q,opts,correct,why],i)=>{const box=document.createElement("div"),label=document.createElement("label"),sel=document.createElement("select"),btn=document.createElement("button"),fb=document.createElement("div");box.className="question";sel.id=id+i;label.htmlFor=sel.id;label.textContent=(i+1)+". "+q;const empty=new Option("Selecciona una respuesta","");empty.disabled=true;empty.selected=true;sel.add(empty);opts.forEach((o,j)=>sel.add(new Option(o,String(j))));btn.textContent="Comprobar";btn.className="primary";fb.className="feedback";fb.setAttribute("role","status");fb.hidden=true;sel.onchange=()=>{fb.hidden=true;};btn.onclick=()=>{fb.hidden=false;if(sel.value===""){fb.classList.add("wrong");fb.textContent="Selecciona una opción.";return;}const ok=+sel.value===correct;fb.classList.toggle("wrong",!ok);fb.textContent=(ok?"Correcto. ":"Revisa tu respuesta. ")+why;if(track&&ok){solved.add(i);$("progress").value=solved.size;$("score").textContent=solved.size+" de 10 ejercicios resueltos correctamente.";}};box.append(label,sel,btn,fb);$(id).append(box);});}
+questions("practice",practice,true);questions("applications",apps,false);
+$("practiceReset").onclick=()=>{solved.clear();$("progress").value=0;$("score").textContent="0 de 10 ejercicios resueltos correctamente.";document.querySelectorAll("#practice select").forEach(s=>s.selectedIndex=0);document.querySelectorAll("#practice .feedback").forEach(f=>f.hidden=true);};
+["¿Por qué a(b+c) y ab+ac representan la misma área?","Si se duplica la altura y se conservan las bases, ¿qué sucede con las áreas parciales y el área total?","¿Cómo interpretar geométricamente la factorización 4x+12 cuando x>0?","¿Qué sucede con el orden al multiplicar ambos miembros de una desigualdad por −1?","¿Por qué se invierte el sentido al dividir por un número negativo?","¿Por qué multiplicar por cero no es una transformación equivalente de una desigualdad estricta?","¿Permite el modelo de áreas representar directamente factores negativos? Justifica."].forEach((q,i)=>{const l=document.createElement("label"),t=document.createElement("textarea"),box=document.createElement("div");box.className="question";t.id="ref"+i;t.rows=3;l.htmlFor=t.id;l.textContent=(i+1)+". "+q;box.append(l,t);$("reflection").append(box);});
+drawArea();resetPrediction();
+</script></body></html>
