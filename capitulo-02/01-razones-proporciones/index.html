@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATLAS 02.01 | Diferentes cantidades, una misma razón</title>
+<style>
+:root{font:16px/1.6 system-ui,sans-serif;color:#20372b;background:#f2f6f3;--green:#205c39;--line:#d6e2d9;--blue:#215db5;--amber:#9b590e}
+*{box-sizing:border-box}body{margin:0}header,footer{background:#173e2a;color:white;padding:24px max(20px,calc((100% - 1080px)/2))}header small{letter-spacing:.13em;color:#c8e6d0}h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.2;margin:12px 0}header p{max-width:800px;margin:6px 0}h2,h3{line-height:1.3}h2{margin-top:0}main{max-width:1120px;margin:auto;padding:24px 20px}article,section.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:18px}nav,.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}button,select,input,textarea{font:inherit;color:#173e2a;border:1px solid #789383;border-radius:8px;padding:10px 14px;background:white;max-width:100%}button,select{cursor:pointer}button.primary,button[aria-current=true]{background:var(--green);color:white}button[aria-pressed=true]{background:#d2ead9;border-color:#205c39;box-shadow:inset 0 0 0 1px #205c39}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #b26c10;outline-offset:3px}button:disabled{opacity:.55;cursor:default}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px}.muted{color:#52665a}.feedback{background:#edf4ef;border-left:4px solid #52815e;padding:14px;border-radius:6px;margin:10px 0}.wrong{background:#fff4df;border-color:#a36b19}.formula{font-size:clamp(1.15rem,2.9vw,1.6rem);font-weight:700;overflow-wrap:anywhere}.frac{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;line-height:1.2}.frac span:first-child{border-bottom:1px solid;padding:0 5px}.control{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;margin-bottom:10px}.control label{grid-column:1/-1;font-weight:600}.control input{width:100%}input[type=range]{accent-color:var(--green);padding:0;border:0}output{font-weight:700;min-width:28px;text-align:right}.control-grid,.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.metrics>div{background:#edf4ef;border-radius:10px;padding:12px;min-width:0}.metrics small{display:block;color:#52665a}.metrics strong{font-size:clamp(1rem,2.6vw,1.4rem);overflow-wrap:anywhere}.graph{border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0}.graph svg{display:block;width:100%;height:auto}.graph svg text{font-family:system-ui,sans-serif;fill:#20372b;font-size:15px}.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem;margin-top:10px}.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px}.blue{color:var(--blue)}.amber{color:var(--amber)}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid var(--line);padding:9px;text-align:left}th{background:#e9f1eb}tr.selected{background:#d2ead9;font-weight:650}.math-note{border-left:3px solid var(--green);padding:10px 12px;background:#edf4ef;border-radius:4px}.question{border-top:1px solid var(--line);padding:15px 0}.question label{display:block;font-weight:650;margin-bottom:8px}.question select{width:min(100%,480px);margin:0 8px 8px 0}.question input{width:165px;margin:0 8px 8px 0}.question .feedback{margin:5px 0}details{padding:12px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:650}textarea{width:100%;resize:vertical}progress{width:100%;accent-color:var(--green)}.bar-track{background:#e0e7e2;height:13px;border-radius:4px;overflow:hidden;margin-top:6px}.bar{height:13px}.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;background:white;padding:10px;z-index:4}.compact{margin:6px 0}.space{margin-top:20px}.graph-scroll{overflow-x:auto}.graph-scroll svg{min-width:340px}[hidden]{display:none!important}
+@media(max-width:700px){.layout{grid-template-columns:1fr}article,section.panel{padding:16px}.graph{padding:8px}}
+@media(max-width:480px){main{padding:16px 10px}header,footer{padding:20px 14px}nav button{flex:1 1 42%}.control-grid{grid-template-columns:1fr}.graph-scroll svg{min-width:320px}.formula{font-size:1.2rem}.metrics{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<header><small>ATLAS · ÁLGEBRA Y TRIGONOMETRÍA · 02.01</small><h1>Diferentes cantidades, una misma razón</h1><p>Explora las relaciones multiplicativas, construye razones equivalentes y comprende las propiedades de las proporciones.</p></header>
+<main id="main">
+<article><strong>Objetivo de aprendizaje</strong><p>Comprender las razones y proporciones mediante la coordinación de representaciones numéricas, algebraicas, gráficas y tabulares, y aplicarlas en situaciones contextualizadas en ingeniería.</p><p>Duración estimada: 20 minutos.</p><details><summary>Conocimientos previos</summary><p>Operaciones con números reales, fracciones equivalentes, razón, proporción, propiedad fundamental y conversión de unidades.</p></details></article>
+<nav aria-label="Espacios de aprendizaje"><button data-page="0" aria-current="true">01 · Comprende</button><button data-page="1">02 · Explora</button><button data-page="2">03 · Practica</button><button data-page="3">04 · Aplica</button></nav>
+<section class="panel" id="p0"><h2>Comprende</h2>
+<h3>Razones: comparar mediante un cociente</h3>
+<p>La razón de a a b se expresa como a:b o a/b, siempre que b ≠ 0. El orden importa: a es el antecedente y b es el consecuente.</p>
+<div class="math-note"><div class="formula"><span class="frac"><span>2</span><span>3</span></span> = <span class="frac"><span>4</span><span>6</span></span> = <span class="frac"><span>6</span><span>9</span></span></div><p class="compact">Multiplicar ambos términos por el mismo factor no nulo conserva el valor: (ka)/(kb) = a/b, con b ≠ 0 y k ≠ 0.</p></div>
+<p>Si a ≠ 0 y b ≠ 0, la razón inversa es b/a. Las dos razones son recíprocas. Cuando a = 0, la razón es cero, pero no tiene inversa.</p>
+<p>Sumar la misma cantidad a ambos términos no conserva, en general, la razón: 2/3 ≠ 4/5 aunque ambas parejas tienen diferencia 1. Compara multiplicativamente, no solo mediante restas.</p>
+<h3>Proporciones: igualdad de dos razones</h3>
+<p class="formula"><span class="frac"><span>a</span><span>b</span></span> = <span class="frac"><span>c</span><span>d</span></span> ⇔ ad = bc, con b ≠ 0 y d ≠ 0.</p>
+<p>a y d son los extremos; b y c, los medios. Multiplicar por bd permite obtener la igualdad de productos; dividir por bd demuestra el recíproco.</p>
+<p>Por ejemplo, 6/8 = 9/12 porque 6·12 = 8·9 = 72. No basta que los productos sean iguales cuando un denominador es cero: 2·0 = 0·3, pero 2/0 y 3/0 no existen.</p>
+<h3>Transformaciones de una proporción</h3>
+<div class="table-wrap"><table><thead><tr><th>Transformación</th><th>Igualdad resultante</th><th>Condición adicional</th></tr></thead><tbody><tr><td>Inversión</td><td>b/a = d/c</td><td>a, c ≠ 0</td></tr><tr><td>Intercambio de medios</td><td>a/c = b/d</td><td>c ≠ 0</td></tr><tr><td>Intercambio de extremos</td><td>d/b = c/a</td><td>a ≠ 0</td></tr><tr><td>Composición</td><td>(a+b)/b = (c+d)/d</td><td>Ninguna</td></tr><tr><td>Descomposición</td><td>(a−b)/b = (c−d)/d</td><td>Ninguna</td></tr></tbody></table></div>
+<p class="muted">Se parte de a/b = c/d, con b,d ≠ 0. Las transformaciones conservan la igualdad, aunque pueden cambiar el valor común.</p>
+<h3>Interpretación de las unidades</h3><p>Para comparar dos longitudes con una razón sin unidades, exprésalas en la misma unidad. Cuando las magnitudes son diferentes, conserva las unidades: por ejemplo, 180 L/6 min = 30 L/min es un caudal medio, no necesariamente constante.</p>
+<button class="primary" data-page="1">Ir a Explora</button>
+</section>
+<section class="panel" id="p1" hidden><h2>Explora</h2>
+<div class="actions"><button id="ratioMode" aria-pressed="true">Construyendo razones equivalentes</button><button id="propMode" aria-pressed="false">Explorando las proporciones</button></div>
+<div id="ratioPanel">
+<h3>Actividad 1. Construyendo razones equivalentes</h3><p>Modifica los términos de la razón y el factor positivo. Observa cómo cambian las cantidades y qué permanece constante.</p>
+<div class="layout"><div>
+<div class="control"><label for="a">Antecedente a</label><input id="a" type="range" min="1" max="6" step="1" value="2"><output id="av" for="a">2</output></div>
+<div class="control"><label for="b">Consecuente b</label><input id="b" type="range" min="1" max="6" step="1" value="3"><output id="bv" for="b">3</output></div>
+<div class="control"><label for="k">Factor de escala k</label><input id="k" type="range" min="1" max="5" step="1" value="2"><output id="kv" for="k">2</output></div>
+<p class="muted">La exploración visual utiliza cantidades enteras positivas. Cada bloque representa una unidad.</p>
+<button id="ratioReset">Reiniciar</button>
+</div><div class="graph graph-scroll" role="region" aria-label="Representación de cantidades en bloques" tabindex="0"><svg id="ratioGraph" viewBox="0 0 500 230" role="img"></svg><div class="legend"><span><i style="background:#3273b9"></i>Antecedente</span><span><i style="background:#df983c"></i>Consecuente</span></div></div></div>
+<div class="metrics space" aria-live="polite"><div><small>Razón original</small><strong id="originalRatio"></strong></div><div><small>Razón equivalente</small><strong id="equivRatio"></strong></div><div><small>Valor exacto simplificado</small><strong id="exactRatio"></strong></div><div><small>Valor decimal aproximado</small><strong id="decimalRatio"></strong></div></div>
+<p class="formula" id="ratioFormula"></p>
+<h3>Representación tabular</h3><div class="table-wrap"><table><thead><tr><th>Factor</th><th>Antecedente</th><th>Consecuente</th><th>Razón simplificada</th></tr></thead><tbody id="ratioTable"></tbody></table></div>
+<div class="feedback" id="ratioFeedback" role="status"></div>
+<h3>¿Qué ocurre si sumamos en vez de multiplicar?</h3><p>Compara la razón original con (a+k):(b+k). Predice si son iguales antes de comprobar.</p>
+<div class="actions"><button data-add-predict="yes" aria-pressed="false">Son iguales</button><button data-add-predict="no" aria-pressed="false">Son diferentes</button><button class="primary" id="addCheck" disabled>Comprobar</button></div>
+<div id="addFeedback" class="feedback" role="status">Elige una predicción.</div>
+</div>
+<div id="propPanel" hidden>
+<h3>Actividad 2. Explorando las proporciones</h3><p>Modifica los cuatro términos por separado; compara los productos de los extremos y los medios.</p>
+<div class="layout"><div><div class="control-grid">
+<div class="control"><label for="pa">Término a</label><input id="pa" type="range" min="1" max="12" step="1" value="2"><output id="pav" for="pa">2</output></div>
+<div class="control"><label for="pb">Término b</label><input id="pb" type="range" min="1" max="12" step="1" value="3"><output id="pbv" for="pb">3</output></div>
+<div class="control"><label for="pc">Término c</label><input id="pc" type="range" min="1" max="12" step="1" value="4"><output id="pcv" for="pc">4</output></div>
+<div class="control"><label for="pd">Término d</label><input id="pd" type="range" min="1" max="12" step="1" value="6"><output id="pdv" for="pd">6</output></div>
+</div><button id="propReset">Reiniciar</button> <button id="propCounter">Ver contraejemplo</button></div>
+<div class="graph"><svg id="propGraph" viewBox="0 0 430 190" role="img"></svg></div></div>
+<div id="propEquation" class="formula" aria-live="polite"></div>
+<div class="metrics"><div><small>Producto de extremos: a · d</small><strong class="blue" id="extremes"></strong><div class="bar-track"><div id="extremeBar" class="bar" style="background:#3273b9"></div></div></div><div><small>Producto de medios: b · c</small><strong class="amber" id="means"></strong><div class="bar-track"><div id="meanBar" class="bar" style="background:#df983c"></div></div></div><div><small>Valor de la primera razón</small><strong id="firstValue"></strong></div><div><small>Valor de la segunda razón</small><strong id="secondValue"></strong></div></div>
+<div id="propFeedback" class="feedback" role="status"></div>
+<div class="space"><h3>Transforma ambas razones</h3><label for="transform">Selecciona una transformación</label> <select id="transform"><option value="inverse">Invertir ambas razones</option><option value="means">Intercambiar medios</option><option value="extremes">Intercambiar extremos</option><option value="compose">Composición</option><option value="decompose">Descomposición</option></select><p id="transformResult" class="formula"></p><p id="transformFeedback" class="muted"></p></div>
+<details><summary>¿Y si un denominador es cero?</summary><p>El laboratorio mantiene b y d positivos para que ambas razones existan. Si b o d fuese cero, la comparación por cocientes no estaría definida, incluso si coincidieran los productos cruzados.</p></details>
+</div>
+<div class="actions"><button class="primary" data-page="2">Ir a Practica</button></div></section>
+<section class="panel" id="p2" hidden><h2>Practica</h2><p>Resuelve diez ejercicios. Puedes cambiar cada respuesta y volver a comprobarla.</p><progress id="progress" max="10" value="0" aria-label="Ejercicios resueltos correctamente"></progress><p id="score" role="status">0 de 10 ejercicios resueltos correctamente.</p><div id="practice"></div><button id="practiceReset">Reiniciar práctica</button> <button class="primary" data-page="3">Ir a Aplica</button></section>
+<section class="panel" id="p3" hidden><h2>Aplica</h2><h3>Cinco situaciones contextualizadas</h3><p>Interpreta primero el orden de las magnitudes y sus unidades. Todos los datos representan situaciones hipotéticas de aprendizaje.</p><div id="applications"></div><button id="appReset">Reiniciar situaciones</button>
+<h3 class="space">Reto de aplicación: escala de un plano técnico</h3><p>Una estructura de 12 metros de longitud se representa mediante un segmento de 8 centímetros en un plano. Determina la escala, la representación de una estructura de 18 m y la longitud real de un elemento representado por 5 cm.</p>
+<p class="muted">Escribe los valores numéricos solicitados. Puedes usar coma o punto decimal.</p>
+<div id="challengeQuestions"></div>
+<button id="challengeReset">Reiniciar reto</button>
+<div id="challengeGraph" class="graph space" hidden><h3>Comparación gráfica</h3><svg id="scaleGraph" viewBox="0 0 430 254" role="img" aria-label="Segmentos proporcionales: 12 metros reales corresponden a 8 centímetros en plano; 18 metros a 12 centímetros; 7,5 metros a 5 centímetros."></svg><p class="muted">El esquema conserva las proporciones relativas de los segmentos, no sus dimensiones físicas en pantalla.</p></div>
+<h3 class="space">Preguntas de exploración</h3><p>Escribe tu explicación y después contrástala con la respuesta orientadora.</p><div id="reflection"></div><p class="muted">Las respuestas se conservan mientras la página permanece abierta. No se envían ni se almacenan en un servidor.</p></section>
+</main>
+<footer>ATLAS · Razones y proporciones · Recurso 02.01</footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b]}return a||1};
+const exact=(a,b)=>{if(!b)return"Indefinida";const g=gcd(a,b),sg=b<0?-1:1;return b/g*sg===1?String(a/g*sg):a/g*sg+"/"+b/g*sg};
+const decimal=n=>n.toLocaleString("es-CO",{maximumFractionDigits:6});
+const pars=id=>Number($(id).value);
+function showPage(n){for(let i=0;i<4;i++)$("p"+i).hidden=i!==n;document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-current",String(+b.dataset.page===n))); }
+document.querySelectorAll("[data-page]").forEach(el=>el.addEventListener("click",()=>{showPage(+el.dataset.page);if(!el.closest("nav")){$("p"+el.dataset.page).scrollIntoView({block:"start"});}}));
+function mode(prop){$("ratioPanel").hidden=prop;$("propPanel").hidden=!prop;$("ratioMode").setAttribute("aria-pressed",String(!prop));$("propMode").setAttribute("aria-pressed",String(prop))}
+$("ratioMode").onclick=()=>mode(false);$("propMode").onclick=()=>mode(true);
+const rect=(x,y,w,h,c)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2" fill="'+c+'"/>';
+const label=(x,y,t,anchor="start",c="#20372b")=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" style="fill:'+c+'">'+t+'</text>';
+let addPrediction=null;
+function resetAdd(){addPrediction=null;document.querySelectorAll("[data-add-predict]").forEach(b=>b.setAttribute("aria-pressed","false"));$("addCheck").disabled=true;$("addFeedback").classList.remove("wrong");$("addFeedback").textContent="Elige una predicción."}
+function drawRatio(){const a=pars("a"),b=pars("b"),k=pars("k");["a","b","k"].forEach(id=>$(id+"v").value=$(id).value);
+$("originalRatio").textContent=a+":"+b;$("equivRatio").textContent=a*k+":"+b*k;$("exactRatio").textContent=exact(a,b);$("decimalRatio").textContent=decimal(a/b);
+$("ratioFormula").textContent=a+"/"+b+" = ("+a+" · "+k+")/("+b+" · "+k+") = "+a*k+"/"+b*k;
+let g=label(12,19,"Razón original")+label(12,113,"Razón equivalente (×"+k+")");
+function row(n,groups,y,fill){let s="",x=12;for(let j=0;j<groups;j++){for(let i=0;i<n;i++){s+=rect(x,y,10,24,fill);x+=12}x+=3}return s+label(x+1,y+18,String(n*groups));}
+g+=row(a,1,29,"#3273b9")+row(b,1,60,"#df983c")+row(a,k,123,"#3273b9")+row(b,k,154,"#df983c")+label(12,211,"Cada grupo repite las cantidades de la razón original.");
+$("ratioGraph").innerHTML=g;$("ratioGraph").setAttribute("aria-label","Razón original "+a+" a "+b+" y razón equivalente "+a*k+" a "+b*k+". Factor "+k+".");
+$("ratioTable").innerHTML=Array.from({length:5},(_,i)=>'<tr class="'+(i+1===k?"selected":"")+'"><td>'+(i+1)+(i+1===k?" (seleccionado)":"")+'</td><td>'+a*(i+1)+'</td><td>'+b*(i+1)+'</td><td>'+exact(a,b)+'</td></tr>').join("");
+$("ratioFeedback").textContent="Se multiplicaron ambos términos por "+k+". El valor común permanece en "+exact(a,b)+", aunque las cantidades "+(k===1?"no cambiaron.":"se multiplicaron por "+k+".");resetAdd();
+}
+["a","b","k"].forEach(id=>$(id).oninput=drawRatio);
+$("ratioReset").onclick=()=>{$("a").value=2;$("b").value=3;$("k").value=2;drawRatio()};
+document.querySelectorAll("[data-add-predict]").forEach(btn=>btn.onclick=()=>{addPrediction=btn.dataset.addPredict==="yes";document.querySelectorAll("[data-add-predict]").forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));$("addCheck").disabled=false;$("addFeedback").classList.remove("wrong");$("addFeedback").textContent="Predicción registrada. Comprueba tu respuesta."});
+$("addCheck").onclick=()=>{if(addPrediction===null)return;const a=pars("a"),b=pars("b"),k=pars("k"),eq=a*(b+k)===b*(a+k),ok=eq===addPrediction;$("addFeedback").classList.toggle("wrong",!ok);$("addFeedback").textContent=(ok?"Correcto. ":"Revisa tu predicción. ")+a+"/"+b+(eq?" = ":" ≠ ")+(a+k)+"/"+(b+k)+". "+(eq?"En este caso a=b, así que ambas razones valen 1.":"Sumar el mismo número no conserva la relación multiplicativa en este caso.")};
+function propValues(){return ["pa","pb","pc","pd"].map(pars)}
+function fracText(n,d){return n+"/"+d}
+function comparison(a,b,c,d){return a*d===b*c?" = ":" ≠ "}
+function drawTransform(){const [a,b,c,d]=propValues(),t=$("transform").value;let v,ex;switch(t){case"inverse":v=[b,a,d,c];ex="Se invierten las dos razones; si eran iguales, sus recíprocos también lo son.";break;case"means":v=[a,c,b,d];ex="Se intercambian los medios de la expresión original.";break;case"extremes":v=[d,b,c,a];ex="Se intercambian los extremos de la expresión original.";break;case"compose":v=[a+b,b,c+d,d];ex="Se suma una unidad a ambas razones.";break;default:v=[a-b,b,c-d,d];ex="Se resta una unidad a ambas razones."}const [e,f,g,h]=v;$("transformResult").textContent=fracText(e,f)+comparison(e,f,g,h)+fracText(g,h);$("transformFeedback").textContent=(a*d===b*c?ex:"Las razones de partida no son iguales. La transformación no las convierte en una proporción.")}
+function drawProp(){const [a,b,c,d]=propValues(),p=a*d,q=b*c,m=Math.max(p,q),eq=p===q;["pa","pb","pc","pd"].forEach(id=>$(id+"v").value=$(id).value);
+let s='<path d="M48 65 V30 H382 V65" fill="none" stroke="#215db5" stroke-width="2"/>'+label(215,20,"Extremos (a y d)","middle","#215db5");
+const xs=[48,159,271,382],vs=[a,b,c,d];xs.forEach((x,i)=>{s+=label(x,85,String(vs[i]),"middle")+label(x,105,["a","b","c","d"][i],"middle")});s+=label(104,85,":","middle")+label(215,85,eq?"::":"≠","middle")+label(327,85,":","middle");
+s+='<path d="M159 114 V150 H271 V114" stroke="#9b590e" stroke-width="2" fill="none"/>'+label(215,174,"Medios (b y c)","middle","#9b590e");$("propGraph").innerHTML=s;$("propGraph").setAttribute("aria-label","Extremos "+a+" y "+d+"; medios "+b+" y "+c+". "+(eq?"Forman una proporción.":"No forman una proporción."));
+$("propEquation").textContent=fracText(a,b)+comparison(a,b,c,d)+fracText(c,d);
+$("extremes").textContent=a+" × "+d+" = "+p;$("means").textContent=b+" × "+c+" = "+q;$("extremeBar").style.width=p/m*100+"%";$("meanBar").style.width=q/m*100+"%";
+$("firstValue").textContent=exact(a,b)+" (≈ "+decimal(a/b)+")";$("secondValue").textContent=exact(c,d)+" (≈ "+decimal(c/d)+")";
+$("propFeedback").classList.toggle("wrong",!eq);$("propFeedback").textContent=eq?"Las razones forman una proporción: los productos de los extremos y medios son iguales.":"Las razones no forman una proporción: "+p+" ≠ "+q+". Compara ambos productos.";drawTransform();}
+["pa","pb","pc","pd"].forEach(id=>$(id).oninput=drawProp);$("transform").onchange=drawTransform;
+function setProp(v){["pa","pb","pc","pd"].forEach((id,i)=>$(id).value=v[i]);$("transform").value="inverse";drawProp()}
+$("propReset").onclick=()=>setProp([2,3,4,6]);$("propCounter").onclick=()=>setProp([3,5,7,10]);
+const questions=[
+{q:"Simplifica la razón 24:36.",o:["3:2","2:3","4:9","3:4"],a:1,e:"Divide los dos términos por 12: 24/36=2/3."},
+{q:"¿Cuál razón es equivalente a 3:5?",o:["6:8","9:10","12:20","15:3"],a:2,e:"Multiplica ambos términos por 4: 3:5 = 12:20."},
+{q:"¿Cuál es la razón inversa de 15:25?",o:["3:5","−3:5","5:3","25:40"],a:2,e:"Intercambia los términos: 25/15=5/3."},
+{q:"¿Las razones 0,6:0,9 y 2:3 forman una proporción?",o:["Sí","No","No se puede decidir"],a:0,e:"0,6/0,9=6/9=2/3; ambos denominadores son distintos de cero."},
+{q:"¿Cuáles son los extremos de 4:6 :: 10:15?",o:["6 y 10","4 y 15","4 y 10","6 y 15"],a:1,e:"El primero y el cuarto término son los extremos."},
+{q:"¿3/5 = 7/10?",o:["Sí, porque ambos denominadores son múltiplos de 5","Sí, porque las diferencias son iguales","No, porque 30 ≠ 35"],a:2,e:"Los productos cruzados son 3·10=30 y 5·7=35."},
+{q:"Determina x en x/15 = 4/5.",o:["3","12","20","60"],a:1,e:"5x=60; x=12 y 12/15=4/5."},
+{q:"Determina x en 6/x = 9/12.",o:["8","0","18","9"],a:0,e:"x≠0 y 72=9x; x=8."},
+{q:"¿−4/6 y 2/(−3) forman una proporción?",o:["No, porque los signos están en términos diferentes","Sí, las dos razones valen −2/3","No, ninguna razón es válida"],a:1,e:"−4/6=−2/3=2/(−3); ambos denominadores son no nulos."},
+{q:"Aunque 2·0 = 0·3, ¿se puede afirmar 2/0 = 3/0?",o:["Sí, los productos cruzados coinciden","Sí, ambos cocientes valen cero","No, los dos cocientes están indefinidos"],a:2,e:"La condición b,d≠0 es indispensable para usar la propiedad fundamental."}
+];
+const apps=[
+{q:"En un lote hay 8 piezas A y 12 piezas B. ¿Cuál es la razón de A al total?",o:["2:3","2:5","3:5","8:12"],a:1,e:"El total es 20. La razón es 8/20=2/5, no 8/12."},
+{q:"Una línea de un plano mide 6 cm y representa 3 m. ¿Cuál es su escala?",o:["1:2","2:1","1:50","50:1"],a:2,e:"3 m=300 cm. Entonces 6/300=1/50."},
+{q:"Se registran 180 L de agua en 6 min. ¿Qué representa 180/6?",o:["30 L/min de caudal medio","30 min/L","30 L de volumen total","Un caudal necesariamente constante"],a:0,e:"El cociente expresa volumen por tiempo: 30 L/min de caudal medio."},
+{q:"Dos rectángulos semejantes tienen anchos 4 cm y 10 cm. Si el largo del primero es 6 cm, ¿cuál es el largo del segundo?",o:["12 cm","15 cm","16 cm","20 cm"],a:1,e:"La semejanza conserva la razón ancho/largo: 4/6=10/x, así x=15 cm."},
+{q:"Una mezcla hipotética tiene 3 unidades de material A por 5 de B. Para conservar esa razón con 12 unidades de A, ¿cuántas unidades de B se requieren?",o:["14","15","17","20"],a:3,e:"El antecedente fue multiplicado por 4, de modo que 5·4=20."}
+];
+const practiceCorrect=new Set();
+function renderChoices(container,data,prefix,scored){const root=$(container);root.innerHTML="";data.forEach((item,i)=>{const row=document.createElement("div");row.className="question";row.innerHTML='<label for="'+prefix+i+'">'+(i+1)+'. '+item.q+'</label><select id="'+prefix+i+'"><option value="">Selecciona una respuesta</option>'+item.o.map((x,j)=>'<option value="'+j+'">'+x+'</option>').join("")+'</select><button type="button" id="'+prefix+i+'check">Comprobar</button><div id="'+prefix+i+'feedback" class="feedback" role="status" hidden></div>';root.appendChild(row);const select=$(prefix+i),fb=$(prefix+i+"feedback"),btn=$(prefix+i+"check");btn.disabled=true;select.onchange=()=>{btn.disabled=select.value==="";fb.hidden=true;if(scored){practiceCorrect.delete(i);updateScore()}};btn.onclick=()=>{if(select.value==="")return;const ok=Number(select.value)===item.a;fb.hidden=false;fb.classList.toggle("wrong",!ok);fb.textContent=(ok?"Correcto. ":"Revisa tu respuesta. ")+item.e;if(scored){if(ok)practiceCorrect.add(i);else practiceCorrect.delete(i);updateScore()}}})}
+function updateScore(){$("progress").value=practiceCorrect.size;$("score").textContent=practiceCorrect.size+" de 10 ejercicios resueltos correctamente."}
+$("practiceReset").onclick=()=>{practiceCorrect.clear();renderChoices("practice",questions,"pr",true);updateScore()};
+$("appReset").onclick=()=>renderChoices("applications",apps,"app",false);
+const challenge=[
+{q:"Expresa 12 m en centímetros.",answer:1200,unit:"cm",e:"12·100=1200 cm."},
+{q:"Escribe el denominador n de la escala 1:n.",answer:150,unit:"",e:"8/1200=1/150."},
+{q:"¿Cuántos centímetros mide en el plano la estructura de 18 m?",answer:12,unit:"cm",e:"18 m=1800 cm; 1800/150=12 cm."},
+{q:"¿Cuántos metros reales representa el segmento de 5 cm?",answer:7.5,unit:"m",e:"5·150=750 cm=7,5 m."}
+];const challengeOK=new Set();
+function parseNum(s){const t=s.trim();if(!/^[+-]?(?:\d+(?:[.,]\d+)?|[.,]\d+)$/.test(t))return null;const n=Number(t.replace(",","."));return Number.isFinite(n)?n:null;}
+function renderChallenge(){challengeOK.clear();$("challengeGraph").hidden=true;$("challengeQuestions").innerHTML="";challenge.forEach((item,i)=>{const row=document.createElement("div");row.className="question";row.innerHTML='<label for="ch'+i+'">'+(i+1)+'. '+item.q+'</label><input id="ch'+i+'" type="text" inputmode="decimal" autocomplete="off" placeholder="Respuesta"> '+item.unit+' <button id="ch'+i+'check">Comprobar</button><div id="ch'+i+'feedback" class="feedback" role="status" hidden></div>';$("challengeQuestions").appendChild(row);const input=$("ch"+i),button=$("ch"+i+"check"),feedback=$("ch"+i+"feedback");button.disabled=true;input.oninput=()=>{button.disabled=!input.value.trim();feedback.hidden=true;challengeOK.delete(i);$("challengeGraph").hidden=true};function verify(){let n=parseNum(input.value);feedback.hidden=false;if(n===null){feedback.classList.add("wrong");feedback.textContent="Introduce un número válido (usa coma o punto decimal).";challengeOK.delete(i);$("challengeGraph").hidden=true;return}const ok=Math.abs(n-item.answer)<1e-9;feedback.classList.toggle("wrong",!ok);feedback.textContent=(ok?"Correcto. ":"Revisa tu respuesta. ")+item.e;if(ok)challengeOK.add(i);else challengeOK.delete(i);$("challengeGraph").hidden=challengeOK.size!==challenge.length;}button.onclick=verify;input.addEventListener("keydown",e=>{if(e.key==="Enter"&&!button.disabled)verify()})})}
+$("challengeReset").onclick=renderChallenge;
+function drawScale(){let s="";[{y:22,w:240,real:"12 m reales",plano:"8 cm en el plano"},{y:100,w:360,real:"18 m reales",plano:"12 cm en el plano"},{y:178,w:150,real:"7,5 m reales",plano:"5 cm en el plano"}].forEach(p=>{s+=label(22,p.y,p.real)+rect(22,p.y+10,p.w,22,"#205c39")+'<path d="M22 '+(p.y+40)+' v7 h'+p.w+' v-7" stroke="#52665a" fill="none"/>'+label(22+p.w/2,p.y+64,p.plano,"middle")});$("scaleGraph").innerHTML=s;}
+const reflections=[
+["¿Qué sucede con el valor de una razón cuando se multiplican sus dos términos por un mismo número positivo?","No cambia, porque (ka)/(kb)=a/b si b≠0 y k>0."],
+["¿Se conserva el valor de una razón cuando se suma una misma cantidad a sus dos términos? Justifica.","No en general. Por ejemplo, 2/3≠4/5. Si ambos términos son iguales y las razones están definidas, sí se conserva el valor 1."],
+["¿Cómo puedes obtener tres razones equivalentes a 2:5?","Multiplica ambos términos por 2, 3 y 4: 4:10, 6:15 y 8:20."],
+["¿Qué relación existe entre los productos de los extremos y los medios cuando dos razones forman una proporción?","Son iguales: si a/b=c/d con b,d≠0, entonces ad=bc y recíprocamente."],
+["¿Qué sucede al invertir simultáneamente las dos razones de una proporción?","Si todos los términos son distintos de cero, las razones inversas también son iguales; el valor común se convierte en su recíproco."],
+["¿Por qué no es suficiente comprobar los productos cruzados si alguno de los denominadores es cero?","Porque la razón con denominador cero no está definida. La equivalencia con los productos cruzados requiere denominadores no nulos."]
+];
+$("reflection").innerHTML=reflections.map((r,i)=>'<div class="question"><label for="ref'+i+'">'+(i+1)+'. '+r[0]+'</label><textarea id="ref'+i+'" rows="3" placeholder="Escribe tu explicación"></textarea><details><summary>Respuesta orientadora</summary><p>'+r[1]+'</p></details></div>').join("");
+drawRatio();drawProp();renderChoices("practice",questions,"pr",true);renderChoices("applications",apps,"app",false);renderChallenge();drawScale();updateScore();
+</script>
+</body>
+</html>
